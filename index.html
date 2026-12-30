@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pooja K, ECE student portfolio</title>
+<meta name="claude:search" content="Portfolio of Pooja K, a first-year Electronics and Communication Engineering student. Shows embedded projects with a small LED and fan demo, skills, events and certifications, with links to GitHub and LinkedIn.">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);--bg:#eef3f1;--fg:#10282a;--ac:#0d6b63;--line:#a9c4be;--led:#f2a900;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0c2224;--fg:#e4efec;--ac:#6fd3c4;--line:#2c5052;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0c2224;--fg:#e4efec;--ac:#6fd3c4;--line:#2c5052;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Atkinson Hyperlegible",sans-serif}
+main{max-width:680px;margin:auto;padding:28px 20px}
+h1,h2,h3{font-family:"Chakra Petch",sans-serif;line-height:1.2}
+h1{font-size:clamp(2.6rem,13vw,4.5rem);margin:0;color:var(--ac)}
+h2{margin:40px 0 8px;border-bottom:2px solid var(--line);padding-bottom:4px}
+h3{margin:20px 0 4px}a{color:var(--ac);font-weight:700}
+nav{display:flex;flex-wrap:wrap;gap:18px}
+.demo{border:2px solid var(--line);border-radius:6px;padding:14px;margin-top:12px}
+.out{display:flex;gap:28px;align-items:center;margin-bottom:12px}
+#led{display:inline-block;width:26px;height:26px;border-radius:50%;border:2px solid var(--led)}
+#led.on{background:var(--led);box-shadow:0 0 18px var(--led)}
+#fan{display:inline-block;font-size:34px;line-height:1}
+#fan.on{animation:s .8s linear infinite}@keyframes s{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#fan.on{animation:none;color:var(--led)}}
+button{font:inherit;background:var(--ac);color:var(--bg);border:0;border-radius:4px;padding:8px 12px;margin:0 6px 6px 0;cursor:pointer}
+ul{padding-left:20px}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 100px)}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px;z-index:11}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:12}
+header nav{max-width:680px;margin:auto;gap:4px 14px;font-size:14px}
+section{padding-top:8px}.hero{padding:36px 0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.c{border:1px solid var(--line);border-radius:8px;padding:2px 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.chips li{border:1px solid var(--ac);border-radius:20px;padding:3px 12px}
+.btn{display:inline-block;border:2px solid var(--ac);border-radius:4px;padding:8px 14px;text-decoration:none}
+</style></head><body><header><nav><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#activities">Activities</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header><main>
+<div class="hero"><p>Electronics and Communication Engineering, KPRIET</p><h1>Pooja K</h1><p>First-year ECE student exploring embedded systems, programming and emerging technologies through projects, workshops and practical learning.</p><p><a class="btn" href="#projects">See my projects</a> <a class="btn" href="#contact">Contact me</a></p></div>
+<section id="about"><h2>About me</h2><p>I’m a motivated first-year student seeking to develop strong technical and problem-solving skills.</p><div class="g"><div class="c"><h3>Current role</h3><p>B.E. ECE student, KPRIET</p></div><div class="c"><h3>Focus areas</h3><p>Embedded systems, programming, IoT</p></div><div class="c"><h3>Location</h3><p>Tamil Nadu, India</p></div></div></section>
+<section id="education"><h2>Education</h2><div class="g"><div class="c"><h3>B.E. ECE, 2026–2030</h3><p>KPR Institute of Engineering and Technology, Coimbatore</p></div><div class="c"><h3>BS in Electronic Systems</h3><p>IIT Madras. Qualifier Level completed; starts January 2027</p></div><div class="c"><h3>Class 12, CBSE, 2026</h3><p>Aristo Public School, Cuddalore: 91.2%</p></div><div class="c"><h3>Class 10, CBSE, 2024</h3><p>Aristo Public School, Cuddalore: 93%</p></div></div></section>
+<section id="skills"><h2>Skills</h2><ul class="chips"><li>C</li><li>Python (beginner)</li><li>Basic electronics</li><li>Arduino</li><li>ESP32</li><li>MPU6050 (I2C)</li><li>Wokwi</li><li>AWS fundamentals</li><li>IBM Cloud fundamentals</li><li>IoT fundamentals</li><li>Cybersecurity fundamentals</li><li>Microsoft Word</li><li>PowerPoint</li><li>AI tools</li></ul><h3>Languages</h3><p>Tamil (native), English and Hindi (proficient), German and Japanese (beginner)</p></section>
+<section id="activities"><h2>Certifications and activities</h2><div class="g"><div class="c"><h3>IBM Introduction to Cloud Computing</h3><p>18 November 2026</p></div><div class="c"><h3>Cisco IoT and Digital Transformation</h3><p>23 November 2026</p></div><div class="c"><h3>AWS Cloud Practitioner Essentials</h3><p>17 November 2026</p></div><div class="c"><h3>Google Ads Video Certification</h3><p>21 December 2026</p></div><div class="c"><h3>Cisco Introduction to Cybersecurity</h3><p>29 November 2026</p></div><div class="c"><h3>Uni Athena Basics of Python</h3><p>21 December 2026</p></div></div><h3>Hackathons and workshops</h3><div class="g"><div class="c"><h3>Fusion 2026</h3><p>24-hour hardware hackathon, 4–5 December: Smart AI-Assisted Animal Deterrence Scarecrow</p></div><div class="c"><h3>Smart India Hackathon</h3><p>10 September 2026: AI-Assisted Smart Scarecrow</p></div><div class="c"><h3>Department Project Expo</h3><p>8 September 2026: Smart Object Counting System</p></div><div class="c"><h3>AI Agent Hijack workshop</h3><p>Breaking Multi-Agent Workflow, 18 November 2026</p></div><div class="c"><h3>AIE Workshop</h3><p>28 November 2026</p></div><div class="c"><h3>Technical Expo / Elektrotec</h3><p>Took part in a technical exhibition and explored engineering project ideas</p></div></div></section>
+<section id="projects"><h2>Projects</h2><h3>Gesture-controlled smart device</h3><p>An ESP32 reads an MPU6050 motion sensor over I2C. Swipes control an LED, and a circular twist toggles a fan through a relay module. Simulated in Wokwi.</p><div class="demo">
+<div class="out"><span id="led" role="img" aria-label="LED off"></span><span id="fan" role="img" aria-label="Fan off">✻</span><span id="msg" aria-live="polite">Try the controls (on-screen demo)</span></div>
+<button data-a="on">Swipe right</button><button data-a="off">Swipe left</button><button data-a="fan">Twist</button>
+</div>
+<h3>AI-assisted animal deterrent scarecrow</h3><p>A camera-based design that detects animals and responds with species-specific audio, light and servo motion, coordinated by an Arduino. I worked on sensor selection, system design and presentation.</p><h3>Smart Object Counting System</h3><p>Presented at the Department Project Expo, September 2026.</p></section>
+<section id="contact"><h2>Contact</h2><p>I’m open to learning and collaborating.</p><p><a href="mailto:poojakarunanithi6808@gmail.com">poojakarunanithi6808@gmail.com</a><br><a href="tel:+919597236933">+91 95972 36933</a></p><nav><a href="https://github.com/PoojaKarunanithi" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/pooja-karunanithi-331520433" target="_blank" rel="noopener">LinkedIn</a></nav></section>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{const a=b.dataset.a,f=a==='fan',el=$(f?'fan':'led');
+const on=f?!el.classList.contains('on'):a==='on';el.classList.toggle('on',on);
+const t=(f?'Fan':'LED')+(on?' on':' off');el.setAttribute('aria-label',t);$('msg').textContent=t});
+</script></body></html>
